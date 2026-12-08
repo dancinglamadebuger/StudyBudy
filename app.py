@@ -354,7 +354,8 @@ def generate_flashcards(pages):
 
 with st.sidebar:
 
-    st.title("🧠 StudyBudy")
+    st.image("logo.png", width=80)
+    st.title("StudyBudy")
 
     st.caption("Your intelligent learning workspace")
 
@@ -388,7 +389,8 @@ with st.sidebar:
 # MAIN PAGE
 # =====================================
 
-st.title("🧠 StudyBudy")
+st.image("logo.png", width=120)
+st.title("StudyBudy")
 
 st.subheader(
     "Intelligent Document & Learning Assistant"
